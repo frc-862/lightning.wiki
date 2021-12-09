@@ -9,7 +9,7 @@
 
 ## Wiki Contents
 
-1. [Set Up & Getting Started]()
+1. [Set Up & Getting Started](https://github.com/frc-862/lightning/wiki/setup)
 2. [Structure of a Robot Program]()
 3. [Drivetrains]()
 4. [Autonomous Programming]()
