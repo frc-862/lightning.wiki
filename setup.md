@@ -4,6 +4,8 @@
 
 This is the common codebase for [FRC team 862's](http://lightningrobotics.com/wordpress/) robots.
 
+Javadocs for this project can be found [here](https://frc-862.github.io/lightning/).
+
 ## Installation & Dependencies
 
 To use this project in a WPILib command-based robot project, walk through the following steps.
