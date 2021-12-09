@@ -1,4 +1,4 @@
-<img src="https://drive.google.com/uc?export=view&id=1NvLVlYFkt8daVb-VCysoQu6QVBZ6ocHH" width="40%">
+<img src="https://drive.google.com/uc?export=view&id=1NvLVlYFkt8daVb-VCysoQu6QVBZ6ocHH" width="40%">\
 Common Library
 
 1. [Set Up & Getting Started](https://github.com/frc-862/lightning/wiki/setup)
