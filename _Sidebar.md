@@ -2,7 +2,7 @@
 Common Library
 
 1. [Set Up & Getting Started](https://github.com/frc-862/lightning/wiki/setup)
-2. [Structure of a Robot Program]()
+2. [Base Robot Program]()
 3. [Drivetrains]()
     1. [Overview]()
     2. [Swerve]()
