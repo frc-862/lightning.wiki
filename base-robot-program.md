@@ -45,4 +45,4 @@ public class VoidContainer extends LightningContainer {
 }
 ```
 
-Now all that's left to do is implement different subsystems connect them all together in this class.
+Now all that's left to do is implement different subsystems and connect them all together in this class.
